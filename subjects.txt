@@ -1,0 +1,10 @@
+Evan Hariadi|Semester 1|Python|Python|Python|Python|Python
+Evan Hariadi|Semester 2|Introduction to Java|Introduction to Java|Introduction to Java|Introduction to Java|Introduction to Java
+Evan Hariadi|Semester 3|Database Management|Discrete Math|Software Engineering|OS Concepts|Ethics
+Evan Hariadi|Semester 4|Programming Basics|Object Oriented Analysis|Enterprise Systems|Algorithms|Mobile Apps
+Evan Hariadi|Semester 5|Introduction to Java|System Analysis|Advanced Java|Network Security|Project Management
+Evan Hariadi|Semester 6|Machine Learning|Cloud Computing|Big Data|Cyber Security|Human Computer Interaction
+Evan Hariadi|Semester 7|Research Methods|Digital Marketing|Entrepreneurship|Software Testing|Specialization 1
+Evan Hariadi|Semester 8|Programming Basics|Final Year Project|Internship|Technical Documentation|Specialization 2
+15335337|Semester 1|SAP ERP|Accounting|Business Math|Management|Economics
+Evan Hariadi|7|Introduction to Java|Data Structures|System Analysis|Network Security|M101

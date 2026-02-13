@@ -1,0 +1,25 @@
+Evan Hariadi|chicken|Evan Hariadi|Female|evanhariadipoop@gmail.com|+69 694203469|65
+pria_k|SunnyDay9|Priyanka Kaur|Female|pria.k@student.edu|+60172233445|22
+marcus_l|FastCar77|Marcus Lim|Male|marcus.l@gmail.com|+60113344556|19
+fatima_a|Moonlight1|Fatima Ahmad|Female|fatima.a@edu.my|+60195566778|21
+ryan_t|Skate88!|Ryan Tan|Male|ryan.tan@outlook.com|+60167788990|23
+chloe_w|Baking99|Chloe Wong|Female|chloe.w@student.net|+60142233441|20
+kevin_s|GamerMode|Kevin Smith|Male|kevin.s@email.com|+60128899001|22
+anisa_m|Gardening1|Anisa Mohd|Female|anisa.m@edu.my|+60134455662|19
+josh_b|GuitarHero|Josh Bennett|Male|josh.b@gmail.com|+60175566773|21
+sara_l|PianoKeys|Sara Lee|Female|sara.lee@student.edu|+60112233444|20
+steve_r|Shield77|Steve Rogers|Male|s.rogers@student.edu|+60198877665|21
+may_p|Floral9|May Parker|Female|may.p@student.edu|+60126655443|19
+bruce_b|GreenMachine|Bruce Banner|Male|b.banner@student.edu|+60163344559|22
+diana_p|Lasso99|Diana Prince|Female|diana.p@student.edu|+60147788992|20
+tony_s|Reactor!1|Tony Stark|Male|t.stark@student.edu|+60112233114|21
+jane_f|StarGaze|Jane Foster|Female|jane.f@student.edu|+60139988776|20
+charles_x|MindOpen|Charles Xavier|Male|c.xavier@student.edu|+60124455110|23
+clark_k|SuperFly|Clark Kent|Male|c.kent@student.edu|+60174433221|21
+selina_k|CatBurglar|Selina Kyle|Female|s.kyle@student.edu|+60193322110|22
+arthur_c|TideWave|Arthur Curry|Male|a.curry@student.edu|+60162211443|20
+natasha_r|WidowByte|Natasha Romanoff|Female|n.romanoff@student.edu|+60114455667|21
+bruce_w|GothamKnight|Bruce Wayne|Male|b.wayne@student.edu|+60145566778|22
+isabel_v|Travel2026|Isabel Vazquez|Female|i.vazquez@email.com|+60127788112|20
+toby_m|SpiderFan|Toby Maguire|Male|t.maguire@student.edu|+60198822334|22
+gwen_s|WebSwing1|Gwen Stacy|Female|g.stacy@student.net|+60135544332|21

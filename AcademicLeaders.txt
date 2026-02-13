@@ -1,0 +1,15 @@
+dean_tan|AdminAccess1|Tan Wei Han|Male|tanwh@admin.edu|+60169983322|52
+head_sarah|LeaderShip88|Sarah Jenkins|Female|s.jenkins@management.edu|+60183341122|49
+dean_clark|Krypton12|Clark Kent|Male|c.kent@admin.edu|+60174433221|45
+head_selina|GothamCat|Selina Kyle|Female|s.kyle@management.edu|+60193322110|38
+dean_arthur|OceanKing|Arthur Curry|Male|a.curry@admin.edu|+60162211443|50
+head_natasha|SpyderWeb|Natasha Romanoff|Female|n.romanoff@management.edu|+60114455667|36
+dean_bruce|NightWing|Bruce Wayne|Male|b.wayne@admin.edu|+60145566778|46
+registrar_lee|Records99|Robert Lee|Male|r.lee@admin.edu|+60128877443|58
+provost_gwen|Academic101|Gwen Stacy|Female|g.stacy@admin.edu|+60132211445|43
+dean_fury|ShieldEye1|Nick Fury|Male|n.fury@admin.edu|+60191122334|55
+head_walter|Chemistry1|Walter White|Male|w.white@management.edu|+60117766554|50
+dean_hanson|StudentAffair|Linda Hanson|Female|l.hanson@admin.edu|+60124455332|47
+head_choi|Finance202|Choi Min-ho|Male|m.choi@management.edu|+60168899221|41
+dean_smith|GlobalReach|Agent Smith|Male|a.smith@admin.edu|+60171122339|45
+head_ripley|AlienWatch|Ellen Ripley|Female|e.ripley@management.edu|+60143322115|44

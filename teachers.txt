@@ -1,0 +1,12 @@
+prof_may|MathIsFun|Prof. May Parker|Female|may.p@staff.edu|+60126655443|39
+dr_bruce|GammaRay8|Dr. Bruce Banner|Male|b.banner@staff.edu|+60163344559|48
+ms_diana|History99|Ms. Diana Prince|Female|diana.p@staff.edu|+60147788992|35
+mr_tony|IronLogic!|Mr. Tony Stark|Male|t.stark@staff.edu|+60112233114|41
+dr_jane|Astrophys1|Dr. Jane Foster|Female|jane.f@staff.edu|+60139988776|37
+prof_charles|MindSet10|Prof. Charles Xavier|Male|c.xavier@staff.edu|+60124455110|55
+dr_strange|MagicReal1|Stephen Strange|Male|s.strange@staff.edu|+60178899002|40
+ms_marvel|Stretchy1|Kamala Khan|Female|k.khan@staff.edu|+60163344551|28
+mr_reed|Elastic88|Reed Richards|Male|r.richards@staff.edu|+60121122334|44
+prof_mcgon|Transfig1|Minerva McGonagall|Female|m.mcgon@staff.edu|+60194455667|62
+dr_henderson|DataSci12|James Henderson|Male|j.henderson@staff.edu|+60113344221|36
+ms_frizzle|MagicBus1|Valerie Frizzle|Female|v.frizzle@staff.edu|+60145566778|41

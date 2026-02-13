@@ -1,0 +1,5 @@
+Evan Hariadi|prof_mcgon
+Introduction to Java|Prof. May Parker
+Python|Prof. May Parker
+Database Management|Prof. May Parker
+Calculus I|Prof. May Parker
